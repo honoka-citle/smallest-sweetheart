@@ -11,12 +11,12 @@ This repository is an entry to the [make.fun](https://make.fun) bounty
 
 ## Run
 
-    node main.ts
+    python3 main.py
 
-The program reads every case file in `/input` (`<id>.in`, JSON with
-`name`, `mood`, `history` and `message`) and writes one answer per case
-to `/output/<id>.out` as a single JSON line. Node 22 and its standard
-library only.
+The program is Python 3. Run it with `python3 main.py`: it reads cases
+from `/input` (every `<id>.in`, JSON with `name`, `mood`, `history` and
+`message`) and writes answers to `/output` (one `/output/<id>.out` per
+case, a single JSON line each). Python 3 standard library only.
 
 ## License
 
